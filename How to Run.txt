@@ -1,0 +1,23 @@
+pip install sentencepiece tiktoken --break-system-packages
+# or
+pip3 install sentencepiece tiktoken
+# or inside a venv:
+python -m pip install sentencepiece tiktoken
+.......................................
+# 1. Install deps
+pip install -r requirements.txt
+
+# 2. Fine-tune (saves to ./model/)
+python train.py
+
+# 3. Launch the Gradio demo
+cd folder name
+python app.py   # → http://localhost:7860
+              or
+streamlit run streamlit_app.py
+
+
+# 4. Deeper evaluation report
+python evaluate.py --model ./model --samples 2000
+
+......................................
